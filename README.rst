@@ -20,6 +20,9 @@ Introduction
 
 Send Logs to Grafana Loki
 
+Nothing to See Here Yet
+========================
+This is a work in progress and right now only contains the output of the AdaFruit `cookiecutter` scaffolding tool.
 
 Dependencies
 =============
